@@ -1,0 +1,1 @@
+{"dependencies":{"@capacitor/android":"^6.0.0","@capacitor/app":"^6.0.0","@capacitor/core":"^6.0.0"},"description":"Shadow Survivor - primeiro port para celular (APK)","name":"shadow-survivor","scripts":{"build":"npx cap sync android"},"version":"1.0.0"}
